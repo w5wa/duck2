@@ -1,0 +1,6 @@
+{
+  "name": "Dukto Cyber",
+  "description": "Futuristic cyberpunk LAN file and text transfer utility implementing the Dukto UDP/TCP 4644 protocol with real-time peer radar and packet logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

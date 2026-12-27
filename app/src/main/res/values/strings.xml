@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Dukto Cyber</string>
+    <string name="app_subtitle">LAN NODE // UDP·TCP</string>
+    <string name="nav_radar">Radar</string>
+    <string name="nav_transfer">Transfer</string>
+    <string name="nav_logs">Logs</string>
+    <string name="nav_config">Config</string>
+    <string name="action_scan">Scan LAN</string>
+    <string name="action_direct_ip">Direct IP</string>
+    <string name="action_loopback">Loopback</string>
+    <string name="action_send_files">Send Files</string>
+    <string name="action_send_media">Send Media</string>
+    <string name="action_send_text">Send Text</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_ping">Ping Peer</string>
+    <string name="action_close">Close</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_share">Share</string>
+    <string name="label_local_node">Local Node</string>
+    <string name="label_peers_online">Peers Online</string>
+    <string name="label_no_peers_title">No Peers Detected</string>
+    <string name="label_no_peers_body">Listening on LAN UDP/TCP port. Ensure other Dukto nodes are on the same subnet or target an IP directly.</string>
+    <string name="label_protocol_warning">Unencrypted LAN Protocol — Use only on trusted local networks. Wire-compatible with Dukto R6.</string>
+</resources>
